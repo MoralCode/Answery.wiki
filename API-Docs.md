@@ -20,6 +20,6 @@ returns a random static question from answery's list (such as: How much do you l
 
 return a specific question by its ID.
 
-**`?action=all&id=#`**
+**`?action=all`**
 
 returns all the questions in answery's list.
