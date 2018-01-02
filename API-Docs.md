@@ -1,5 +1,3 @@
-# Answery API
-
 The api URL is `https://www.answery.herokuapp.com/api/api.php`. all responses are in JSON.
 
 <br>
