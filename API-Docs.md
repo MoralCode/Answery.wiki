@@ -41,7 +41,7 @@ returns a random static question from answery's list (such as: How much do you l
 
 `question` - This is the text of the question and is included in every response to a valid api call.
 
-`answerType` - This is a string specifying how the user should answer. Possibilities as of this writing are "short answer", "multiplechoice", and "rating".
+`answerType` - This is a string specifying how the user should answer. Possibilities as of this writing are "short answer", "multiplechoice", and "rating" (rating means to display the user some kind of point scale to allow them to rank the thing mentioned in the `question`).
 
 `choices` - An array containing possible choices, if applicable. This will be included for multiple choice questions. If the array contains one value, that means that al the answers are programmatically the same (see next section), and as such, you may duplicate that value as many times as you wish to get you to your desired number of options for the user.
 
