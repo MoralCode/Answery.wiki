@@ -48,4 +48,37 @@ returns a random static question from answery's list (such as: How much do you l
 
 ### Choices/Options
 
+```
+{
+"optionType":"text",
+"optionContent":"Yes"
+}
+```
 
+
+`optionType` - Specifies the type of option that this is, possible types as of this writing are as follows:
+
+* _"otherAPI"_ - the content of this option will be another array containing the path to an API used by answery as well as an index to use to get the desired value from that array. See the next section on "external API calls" for more information.
+    
+* _"image"_ - the content of this option will be an image path (or probably an external API call) to an image that can be used as a multiple-choice option for the user.
+
+* _"text"_ - plain and simple text-based response option
+
+* _"color"_ - currently only accompanied by the content "random", this option type basically means to generate a random color and present that to the user as a possible option
+
+
+### External API Calls
+
+```
+{
+"path":"http:\/\/random.cat\/meow",
+"key":"file",
+"rawContent":false
+}
+```
+
+`path` - the URL of the API to call (sorry about the auto escaping of certain characters)
+
+`key` - the index to look for in the JSON response from the file at `path` to get the desired value
+
+`rawContent` - if true, that means that the value that this API object represents is just the raw content of the URL given in `path`. This is used for text-based, API-generated responses from the http://setgetgo.com/randomword/get.php API.
