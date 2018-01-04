@@ -1,4 +1,4 @@
-The api URL is `https://www.answery.herokuapp.com/api/api.php`. all responses are in JSON.
+The api URL is `https://answery.herokuapp.com/api/api.php`. all responses are in JSON.
 
 <br>
 
