@@ -1,3 +1,5 @@
+These Docs apply to release version 3.0: https://github.com/DeveloperACE/Answery/releases/tag/v3.0
+
 The api URL is `https://answery.herokuapp.com/api/api.php`. all responses are in JSON.
 
 <br>
